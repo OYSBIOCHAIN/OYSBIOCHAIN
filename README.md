@@ -58,12 +58,12 @@
     <td width="33%" valign="top">
       <a href="https://explorer.oys.bio"><img src="assets/icon-explorer.png" width="40" alt=""></a><br>
       <b><a href="https://explorer.oys.bio">Explorer</a></b><br>
-      <sub>Every block, transaction, token and verified contract, with a Safe badge on each block and the validators in the open.</sub>
+      <sub>Every block, transaction, token and verified contract, with a Safe badge on each block and the validators in the open. Source: <a href="https://github.com/OYSBIOCHAIN/OYS-BIO-Explorer">OYS-BIO-Explorer</a>.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://chromewebstore.google.com/detail/oysbio-wallet/ehlhmoebnkcbjifpooeaalihnacjoodc"><img src="assets/icon-wallet.png" width="40" alt=""></a><br>
       <b><a href="https://chromewebstore.google.com/detail/oysbio-wallet/ehlhmoebnkcbjifpooeaalihnacjoodc">OysBio Wallet</a></b><br>
-      <sub>Browser wallet for Chrome, Edge and Brave. Every request explained in words before you approve it.</sub>
+      <sub>Browser wallet for Chrome, Edge and Brave. Every request explained in words before you approve it. Source: <a href="https://github.com/OYSBIOCHAIN/OYS-BIO-EXTENSIONS">OYS-BIO-EXTENSIONS</a>.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://app.oys.bio"><img src="assets/icon-apps.png" width="40" alt=""></a><br>
@@ -108,7 +108,8 @@ Or press **Add OysBio Chain to wallet** on [explorer.oys.bio](https://explorer.o
 
 Found a vulnerability? Report it privately through the Security tab of
 [OYS-BIO-CHAIN](https://github.com/OYSBIOCHAIN/OYS-BIO-CHAIN/security) (or of
-[OYS-BIO-SDK](https://github.com/OYSBIOCHAIN/OYS-BIO-SDK/security) for the SDK), not in a public issue. A summary of
+[OYS-BIO-SDK](https://github.com/OYSBIOCHAIN/OYS-BIO-SDK/security) for the SDK, of
+[OYS-BIO-EXTENSIONS](https://github.com/OYSBIOCHAIN/OYS-BIO-EXTENSIONS/security) for the wallet), not in a public issue. A summary of
 the internal security review is on [oys.bio/security](https://oys.bio/security); network health is on
 [status.oys.bio](https://status.oys.bio).
 
