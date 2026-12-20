@@ -23,6 +23,21 @@
   A block every three seconds, final once a quorum of validators has built on it.
 </p>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://explorer.oys.bio"><img src="assets/card-explorer.jpg" alt="OysBio Chain Explorer: every block, open to read" width="100%"></a><br>
+      <b><a href="https://explorer.oys.bio">Explorer</a></b><br>
+      <sub>Every block, transaction, token and verified contract, with a Safe badge on each block. Source: <a href="https://github.com/OYSBIOCHAIN/OYS-BIO-Explorer">OYS-BIO-Explorer</a>.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://wallet.oys.bio"><img src="assets/card-wallet.jpg" alt="OysBio Wallet: your coins, your keys. The balance in the picture is an example" width="100%"></a><br>
+      <b><a href="https://chromewebstore.google.com/detail/oysbio-wallet/ehlhmoebnkcbjifpooeaalihnacjoodc">OysBio Wallet</a></b><br>
+      <sub>Browser wallet for Chrome, Edge and Brave. Every request is explained in words before you approve it. Source: <a href="https://github.com/OYSBIOCHAIN/OYS-BIO-EXTENSIONS">OYS-BIO-EXTENSIONS</a>.</sub>
+    </td>
+  </tr>
+</table>
+
 <table align="center">
   <tr>
     <td align="center"><sub>CHAIN ID</sub><br><b><code>69797</code></b></td>
@@ -41,12 +56,12 @@
     <td width="33%" valign="top">
       <a href="https://github.com/OYSBIOCHAIN/OYS-BIO-CHAIN"><img src="assets/icon-node.png" width="40" alt=""></a><br>
       <b><a href="https://github.com/OYSBIOCHAIN/OYS-BIO-CHAIN">OYS-BIO-CHAIN</a></b><br>
-      <sub>Node releases, genesis, contract sources and the go-ethereum patches. Rebuild the node and compare it byte for byte.</sub>
+      <sub>Node releases, genesis, contract sources and the go-ethereum patches. Rebuild the node and compare it byte for byte. Release 1.5.0 brings hybrid finality, from Mainnet block 730,000: blocks go on becoming final while validators are away.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/OYSBIOCHAIN/OYS-BIO-SDK"><img src="assets/icon-sdk.png" width="40" alt=""></a><br>
       <b><a href="https://github.com/OYSBIOCHAIN/OYS-BIO-SDK">OYS-BIO-SDK</a></b><br>
-      <sub><code>@oysbio/sdk</code> for viem: chains, explorer API, Safe finality, wallet helpers and contract verification.</sub>
+      <sub><code>@oysbio/sdk</code> for viem: chains, explorer API, Safe finality, wallet helpers, contract verification and the state of private transfers.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://docs.oys.bio"><img src="assets/icon-docs.png" width="40" alt=""></a><br>
@@ -54,24 +69,17 @@
       <sub>RPC, deploying and verifying contracts, the explorer API, wallets, and Testnet coins from the faucet.</sub>
     </td>
   </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://explorer.oys.bio"><img src="assets/icon-explorer.png" width="40" alt=""></a><br>
-      <b><a href="https://explorer.oys.bio">Explorer</a></b><br>
-      <sub>Every block, transaction, token and verified contract, with a Safe badge on each block and the validators in the open. Source: <a href="https://github.com/OYSBIOCHAIN/OYS-BIO-Explorer">OYS-BIO-Explorer</a>.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://chromewebstore.google.com/detail/oysbio-wallet/ehlhmoebnkcbjifpooeaalihnacjoodc"><img src="assets/icon-wallet.png" width="40" alt=""></a><br>
-      <b><a href="https://chromewebstore.google.com/detail/oysbio-wallet/ehlhmoebnkcbjifpooeaalihnacjoodc">OysBio Wallet</a></b><br>
-      <sub>Browser wallet for Chrome, Edge and Brave. Every request explained in words before you approve it. Source: <a href="https://github.com/OYSBIOCHAIN/OYS-BIO-EXTENSIONS">OYS-BIO-EXTENSIONS</a>.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://app.oys.bio"><img src="assets/icon-apps.png" width="40" alt=""></a><br>
-      <b><a href="https://app.oys.bio">Apps</a></b><br>
-      <sub>Multi-Send, Safe multisig and token tools on <a href="https://app.oys.bio">app.oys.bio</a>, swaps on <a href="https://dex.oys.bio">dex.oys.bio</a>, NFTs on <a href="https://nft.oys.bio">nft.oys.bio</a>.</sub>
-    </td>
-  </tr>
 </table>
+
+## Apps
+
+| App | What it is for |
+| :-- | :-- |
+| [app.oys.bio](https://app.oys.bio) | Multi-Send, Safe multisig and a studio for tokens and NFTs; staking and mining on the Testnet |
+| [app.oys.bio/shielded](https://app.oys.bio/shielded) | Private transfers with zero-knowledge proofs made on your device: an optional trial with a limit. Not anonymous, not independently audited, not offered in every country |
+| [dex.oys.bio](https://dex.oys.bio) | Trade, swap, bridge and provide liquidity |
+| [nft.oys.bio](https://nft.oys.bio) | NFT market |
+| [faucet.oys.bio](https://faucet.oys.bio) | Free coins for the Testnet |
 
 ## Quick start
 
